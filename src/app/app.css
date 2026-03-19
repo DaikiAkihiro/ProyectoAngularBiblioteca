@@ -1,0 +1,48 @@
+.main{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#f4f6f8;
+}
+
+.content{
+  display:flex;
+  gap:40px;
+}
+
+.left-side{
+  max-width:300px;
+}
+
+.divider{
+  width:2px;
+  background:linear-gradient(purple,blue);
+}
+
+.right-side{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.book-card{
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.1);
+  width:180px;
+}
+
+button{
+  background:#4a6cf7;
+  border:none;
+  color:white;
+  padding:6px 10px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#2f4bd1;
+}
